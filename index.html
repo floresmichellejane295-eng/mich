@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the GMMTHÉ merchandise collection.">
+  <title>GMMTHÉ | Merchandise Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="announcement">A little happiness in every package ✦ Welcome to GMMTHÉ!</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="GMMTHÉ home">
+      <img class="brand-logo" src="images/gmmthe-logo.png" alt="GMMTHÉ gold monogram with mascots">
+      <span class="brand-copy"><strong>GMMTHÉ</strong><small>MERCH COLLECTION</small></span>
+    </a>
+    <form class="search-form" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Search plushies, photocards, keychains..." aria-label="Search products">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <button class="cart-shortcut" id="cartShortcut" type="button">🛒 <span>Cart</span> <b id="cartCount">0</b></button>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="active" href="#home">Home</a>
+    <a href="#ships">Shop by ship</a>
+    <a href="#products">More merch</a>
+    <a href="about.html">About us</a>
+  </nav>
+
+  
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">A FAN-FAVORITE LITTLE SHOP</span>
+        <h1>A little piece of your <em>favorite stars.</em></h1>
+        <p>Find cute collectibles, fan-inspired collectibles and keepsakes made to brighten your day.</p>
+        <a class="primary-button" href="#home-video">Teleport to the video <span>↓</span></a>
+        <div class="hero-note">♡ Made for fans, collected with love</div>
+      </div>
+    </section>
+
+    <section class="home-video-section section-wrap" id="home-video">
+      <div class="home-video-intro">
+        <span class="eyebrow">TAKE A LITTLE TOUR</span>
+        <h2>From your favorites<br><em>to your doorstep.</em></h2>
+        <p>See how easy it is to find your favorite merch, add your picks to the cart, and complete your order at GMMTHÉ.</p>
+        <a class="home-video-cta" href="#ships">Find your favorite collection <span>→</span></a>
+        <div class="home-video-mini-note"><span>♡</span> A little happiness in every package</div>
+      </div>
+
+      <div class="home-video-showcase">
+        <div class="home-video-topline">
+          <span class="home-video-live-dot"></span>
+          <span>THE GMMTHÉ SHOPPING EXPERIENCE</span>
+          <span class="home-video-duration">OUR STORE VIDEO</span>
+        </div>
+        <div class="home-video-frame">
+          <video id="homeVideo" controls playsinline preload="auto"
+                 poster="images/fan-collection.jpg" loop muted autoplay>
+            <source src="videos/homepage_video.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+        </div>
+        <div class="home-video-caption">
+          <span class="home-video-caption-icon">▶</span>
+          <span><strong>See how your order comes together</strong><small>Browse · Add to cart · Confirm · Order received</small></span>
+          <span class="home-video-loop-label">↻ LOOP</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-highlights section-wrap" id="promoHighlights">
+      <a class="promo-highlight promo-highlight-main" href="#products">
+        <span class="promo-kicker">A LITTLE TREAT FOR YOU</span>
+        <strong>Find your next<br>favorite keepsake.</strong>
+        <span class="promo-action">Shop the collection →</span>
+      </a>
+      <a class="promo-highlight promo-highlight-side" href="#ships">
+        <span class="promo-kicker">FOUR COLLECTIONS</span>
+        <strong>Your favorite duo,<br>your favorite merch.</strong>
+        <span class="promo-action">Explore the ships →</span>
+      </a>
+    </section>
+
+    <section class="ships-section section-wrap" id="ships">
+      <div class="section-heading">
+        <div><span class="eyebrow">YOUR FAVORITE DUOS</span><h2>Shop by Ship</h2></div>
+        <p>Choose a pair to explore their collection.</p>
+      </div>
+      <div class="ship-grid" id="shipGrid">
+        <a class="ship-card ship-pond" href="pondphuwin.html" data-page="pondphuwin.html">
+          <span class="ship-photo"><img src="images/pondphuwin_card.jpg" alt="PondPhuwin" loading="lazy" onerror="this.style.display='none'"></span>
+          <span class="ship-name">PondPhuwin</span><span class="ship-link">View collection →</span>
+        </a>
+        <a class="ship-card ship-william" href="williamest.html" data-page="williamest.html">
+          <span class="ship-photo"><img src="images/williamest_card.jpg" alt="WilliamEst" loading="lazy" onerror="this.style.display='none'"></span>
+          <span class="ship-name">WilliamEst</span><span class="ship-link">View collection →</span>
+        </a>
+        <a class="ship-card ship-perth" href="perthsanta.html" data-page="perthsanta.html">
+          <span class="ship-photo"><img src="images/perthsanta_card.jpg" alt="PerthSanta" loading="lazy" onerror="this.style.display='none'"></span>
+          <span class="ship-name">PerthSanta</span><span class="ship-link">View collection →</span>
+        </a>
+        <a class="ship-card ship-gemini" href="geminifourth.html" data-page="geminifourth.html">
+          <span class="ship-photo"><img src="images/geminifourth_card.jpg" alt="GeminiFourth" loading="lazy" onerror="this.style.display='none'"></span>
+          <span class="ship-name">GeminiFourth</span><span class="ship-link">View collection →</span>
+        </a>
+      </div>
+      <p class="ship-selection-note" id="shipSelectionNote" aria-live="polite">Select a ship to see its merchandise collection.</p>
+    </section>
+
+
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading product-heading">
+        <div><span class="eyebrow">A LITTLE BIT OF EVERYTHING</span><h2 id="productsTitle">More Merch to Explore</h2></div>
+        <label class="sort-control">Sort:
+          <select id="sortSelect">
+            <option value="random" selected>Shuffle products</option>
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+      <p class="result-message" id="resultMessage" aria-live="polite"></p>
+      <div class="product-grid" id="productList"></div>
+    </section>
+
+    <section class="promo-strip">
+      <div class="promo-icon">♡</div>
+      <div><span class="eyebrow">A NOTE FOR EVERY FAN</span><h2>Collect the moments. Keep the memories.</h2><p>Find a small favorite to make your day a little brighter.</p></div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-badge"><img src="images/gmmthe-logo.png" alt="GMMTHÉ logo"></div>
+      <div><span class="eyebrow">OUR LITTLE STORY</span><h2>About GMMTHÉ</h2><p>GMMTHÉ is a student-created fan merchandise store concept. Browse the collection, choose your favorites, and place an order with GMMTHÉ.</p><p class="disclaimer">This is an independent educational project and is not affiliated with or endorsed by GMMTV. Some product names are supplied collection names; remaining ship names, images, prices, and inventory are editable starter placeholders.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home"><img src="images/gmmthe-logo.png" alt="GMMTHÉ logo"><span>GMMTHÉ</span></a>
+    <p>Made with love for every fan.</p>
+    <span>© 2026 GMMTHÉ Student Project</span>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">YOUR PICKS</span><h2>My shopping cart</h2></div><button class="icon-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Selected items total</span><strong id="cartTotal">₱0.00</strong></div>
+      <p class="cart-note">Shipping fees will be confirmed with your order before dispatch.</p>
+      <button class="primary-button checkout-button" id="checkoutButton" type="button">Checkout Selected Items →</button>
+      <button class="text-button" id="continueShopping" type="button">Continue shopping</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutBackdrop">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="drawer-header"><div><span class="eyebrow">ALMOST YOURS</span><h2 id="checkoutTitle">Checkout</h2></div><button class="icon-button" id="closeCheckout" aria-label="Close checkout">×</button></div>
+      <form id="checkoutForm">
+        <label>Full name<input name="customerName" required maxlength="70" placeholder="Your full name"></label>
+        <label>Contact number<input name="phone" required maxlength="20" placeholder="09XXXXXXXXX"></label>
+        <label>Delivery address<textarea name="address" required maxlength="220" rows="3" placeholder="House number, street, barangay, city"></textarea></label>
+        <label>Payment method
+          <select name="payment" required>
+            <option value="">Choose a payment method</option>
+            <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+            <option value="GCash">GCash</option>
+            <option value="Maya">Maya</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Debit Card">Debit Card</option>
+          </select>
+          <small class="payment-demo-note">Payment selection is for order records in this demo store. No real payment will be charged.</small>
+        </label>
+        <div class="checkout-extra">
+          <div class="coupon-entry">
+            <label for="couponCode">Coupon code</label>
+            <div class="coupon-controls coupon-picker-wrap">
+              <select id="couponCode" aria-label="Choose a coupon">
+                <option value="">Choose a voucher</option>
+                <option value="GMMTHE10">GMMTHE10 · 10% off your order</option>
+                <option value="WELCOME15">WELCOME15 · 15% off (₱500 minimum)</option>
+              </select>
+            </div>
+            <small class="coupon-hint">Choose one voucher for this order. The discount is calculated from your selected items.</small>
+            <p id="couponMessage" class="coupon-message" aria-live="polite"></p>
+          </div>
+          <label class="seller-message-label">Message to the seller
+            <textarea name="sellerMessage" maxlength="500" rows="3" placeholder="Add a note about your order (optional)"></textarea>
+          </label>
+          <div class="checkout-price-breakdown">
+            <div><span>Subtotal</span><strong id="checkoutSubtotal">₱0.00</strong></div>
+            <div><span>Discount</span><strong id="checkoutDiscount">₱0.00</strong></div>
+            <div class="checkout-grand-total"><span>Order total</span><strong id="checkoutTotal">₱0.00</strong></div>
+          </div>
+          <small id="appliedCouponSummary" class="applied-coupon-summary">No coupon applied</small>
+        </div>
+        <p class="payment-note">Cash on Delivery is currently available. Payment is collected upon delivery.</p>
+        <button class="primary-button checkout-submit" type="submit">Confirm my purchase ♡</button>
+      </form>
+    </section>
+  </div>
+
+
+  <div class="payment-sim-backdrop" id="paymentSimBackdrop" aria-hidden="true">
+  <section class="payment-sim-modal" role="dialog" aria-modal="true" aria-labelledby="paymentSimTitle">
+    <button type="button" class="payment-sim-close" id="paymentSimClose" aria-label="Close payment">×</button>
+    <div class="payment-sim-brand" id="paymentSimBrand">GMMTHÉ SECURE CHECKOUT</div>
+    <h2 id="paymentSimTitle">Complete your payment</h2>
+    <p class="payment-sim-note">This is a safe payment simulation for the GMMTHÉ school project. No real money will be charged.</p>
+    <div class="payment-sim-total"><small>Amount to pay</small><strong id="paymentSimAmount">₱0.00</strong></div>
+    <div id="paymentSimDetails" class="payment-sim-details"></div>
+    <label class="payment-sim-check"><input type="checkbox" id="paymentSimAgree"> I confirm this simulated payment.</label>
+    <div class="payment-sim-actions"><button type="button" id="paymentSimCancel" class="payment-cancel">Cancel</button><button type="button" id="paymentSimConfirm" class="payment-confirm" disabled>Pay now</button></div>
+    <small class="payment-sim-footnote">Demo only · Do not enter real banking or card details.</small>
+  </section>
+</div>
+<div class="receipt-backdrop" id="receiptBackdrop" aria-hidden="true">
+    <section class="receipt-paper" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+      <button class="receipt-close" id="closeReceipt" type="button" aria-label="Close receipt">×</button>
+      <div class="receipt-brand">GMMTHÉ <span>♡</span></div>
+      <div class="receipt-kicker">A LITTLE HAPPINESS IN EVERY PACKAGE</div>
+      <div class="receipt-heart">♡</div>
+      <h2 id="receiptTitle">Thank you for<br><em>shopping with us!</em></h2>
+      <p class="receipt-thanks">Your order has been received. Thank you for shopping with GMMTHÉ.</p>
+      <div class="receipt-status"><span></span> ORDER RECEIVED</div>
+      <div class="receipt-meta">
+        <div><small>ORDER NUMBER</small><strong id="receiptOrderNumber"></strong></div>
+        <div><small>DATE</small><strong id="receiptDate"></strong></div>
+      </div>
+      <div class="receipt-rule"><span>✦</span></div>
+      <div class="receipt-customer">
+        <div><small>ORDERED BY</small><strong id="receiptCustomer"></strong></div>
+        <div><small>CONTACT</small><strong id="receiptPhone"></strong></div>
+        <div><small>DELIVERY ADDRESS</small><strong id="receiptAddress"></strong></div>
+        <div><small>PAYMENT METHOD</small><strong id="receiptPayment"></strong></div>
+      </div>
+      <div class="receipt-items-head"><span>YOUR LITTLE FINDS</span><span>AMOUNT</span></div>
+      <div class="receipt-items" id="receiptItems"></div>
+      <div class="receipt-order-extras">
+        <div><span>Subtotal</span><strong id="receiptSubtotal"></strong></div>
+        <div><span>Coupon / discount</span><strong id="receiptCoupon">No coupon used</strong></div>
+        <div><span>Discount amount</span><strong id="receiptDiscount"></strong></div>
+        <div class="receipt-seller-note"><span>MESSAGE TO SELLER</span><p id="receiptSellerMessage">No message</p></div>
+      </div>
+      <div class="receipt-total"><span>TOTAL TO PAY</span><strong id="receiptTotal"></strong></div>
+      <p class="receipt-footer-note">Thank you for supporting our little fan shop.<br>We hope your order brings you joy!</p>
+      <div class="receipt-stamp">MADE WITH LOVE · GMMTHÉ</div>
+      <div class="receipt-actions">
+        <button type="button" class="receipt-download" id="downloadReceipt">↓ Download receipt</button>
+        <button type="button" class="receipt-print" id="receiptTrackOrder">Track this order</button>
+        <button type="button" class="receipt-print" id="printReceipt">Print / Save as PDF</button>
+        <button type="button" class="receipt-done" id="doneReceipt">Continue shopping ♡</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="tracking-backdrop" id="trackingBackdrop" aria-hidden="true">
+    <section class="tracking-card" role="dialog" aria-modal="true" aria-labelledby="trackingTitle">
+      <button type="button" class="tracking-close" id="closeTracking" aria-label="Close">×</button>
+      <h2 id="trackingTitle">Track your order</h2>
+      <p class="tracking-subtitle">Enter the order number from your GMMTHÉ receipt.</p>
+      <form id="trackingForm" class="tracking-search"><input id="trackingInput" placeholder="e.g. GTH-1234567" required><button type="submit">Track</button></form>
+      <div id="trackingResult" class="tracking-result"><p>Your order progress will appear here.</p></div>
+      <small class="tracking-note">Order updates will appear here as your order is processed. Delivery confirmation is provided after dispatch.</small>
+    </section>
+  </div>
+  
+  <section class="seller-chat-panel" id="sellerChatPanel" aria-label="Seller messages" aria-hidden="true">
+    <header><div><strong>GMMTHÉ Seller Chat</strong><small>Questions about products or orders?</small></div><button id="sellerChatClose" type="button" aria-label="Close chat">×</button></header>
+    <div class="seller-chat-suggestions" aria-label="Suggested questions">
+      <button type="button" class="chat-suggestion" data-message="Do you have this product available?">Is this available?</button>
+      <button type="button" class="chat-suggestion" data-message="How much is this product?">How much is this?</button>
+      <button type="button" class="chat-suggestion" data-message="What sizes are available for this product?">Available sizes?</button>
+      <button type="button" class="chat-suggestion" data-message="What coupons or discounts can I use?">Any coupons?</button>
+      <button type="button" class="chat-suggestion" data-message="How much is the shipping fee?">Shipping fee?</button>
+    </div>
+    <div class="seller-chat-messages" id="sellerChatMessages"><p class="chat-welcome">Hi, welcome to GMMTHÉ! Send us your question about merchandise, sizes, stock, or your order.</p></div>
+    <form id="sellerChatForm"><textarea id="sellerChatInput" rows="2" maxlength="500" placeholder="Write a message..." required></textarea><button type="submit">Send</button></form>
+    <small class="chat-local-note">Automatic product replies use the current catalogue and stock. Messages are saved in this browser; a live human seller inbox is not connected.</small>
+  </section>
+
+  <nav class="mobile-shop-nav" aria-label="Quick shopping navigation">
+    <a class="active" href="#home"><span>⌂</span><small>Home</small></a>
+    <a href="#products"><span>▣</span><small>Shop</small></a>
+    <button type="button" id="bottomMessages"><span>☏</span><small>Messages</small></button>
+    <a href="#promoHighlights"><span>♧</span><small>Offers</small></a>
+    <a href="#about"><span>♙</span><small>Me</small></a>
+  </nav>
+  <button type="button" id="floatingCartButton" class="floating-cart-button" aria-label="Open shopping cart">
+    <span class="floating-cart-icon">🛒</span><strong>Cart</strong><span class="floating-cart-count" id="floatingCartCount">0</span>
+  </button>
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span><span>Back to Top</span></button>
+
+  <div class="floating-account-menu" id="floatingAccountMenu" aria-label="Account shortcuts">
+<div class="floating-account-actions" id="floatingAccountActions" aria-hidden="true">
+<button type="button" class="floating-account-action floating-track-action" onclick="openTracking()" aria-label="Track Order"><span>📦</span><b>Track Order</b></button>
+<button type="button" class="floating-account-action floating-history-action" onclick="gmmtheOpenOrderHistory()" aria-label="Order History"><span>🧾</span><b>Order History</b></button>
+<button type="button" class="floating-account-action floating-profile-action" onclick="gmmtheOpenAccount()" aria-label="My Account"><span>👤</span><b>My Account</b></button>
+<button type="button" class="floating-account-action floating-seller-chat-action" id="sellerChatOpen" aria-label="Message the seller"><span>☎</span><b>Message Seller</b></button>
+</div>
+<button type="button" class="floating-account-toggle" id="floatingAccountToggle" aria-expanded="false" aria-controls="floatingAccountActions" aria-label="Open account shortcuts" onclick="gmmtheToggleAccountMenu()"><span class="account-toggle-icon">☰</span><span>More</span></button>
+</div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="history-modal-backdrop" id="orderHistoryBackdrop" aria-hidden="true">
+    <section class="history-modal" role="dialog" aria-modal="true" aria-labelledby="orderHistoryTitle">
+      <div class="history-modal-header"><div><span class="eyebrow">YOUR GMMTHÉ PURCHASES</span><h2 id="orderHistoryTitle">Order History</h2><p>See your orders and share your product experience.</p></div><button class="history-close" id="closeOrderHistory" onclick="gmmtheCloseOrderHistory(); return false;" type="button" aria-label="Close">×</button></div>
+      <div id="orderHistoryList" class="history-order-list"></div>
+    </section>
+  </div>
+  <div class="review-modal-backdrop" id="productReviewBackdrop" aria-hidden="true">
+    <section class="review-modal" role="dialog" aria-modal="true" aria-labelledby="reviewFormTitle">
+      <button class="history-close review-close" id="closeProductReview" onclick="gmmtheCloseReview(); return false;" type="button" aria-label="Close">×</button>
+      <span class="eyebrow">VERIFIED PURCHASE</span><h2 id="reviewFormTitle">Write a review</h2>
+      <p class="review-product-name" id="reviewProductName"></p>
+      <form id="productReviewForm">
+        <input type="hidden" id="reviewProductId"><input type="hidden" id="reviewOrderNumber">
+        <label for="reviewRating">Your rating</label>
+        <select id="reviewRating" required><option value="5">★★★★★ · Excellent</option><option value="4">★★★★☆ · Good</option><option value="3">★★★☆☆ · Okay</option><option value="2">★★☆☆☆ · Not great</option><option value="1">★☆☆☆☆ · Poor</option></select>
+        <label for="reviewPhoto">Add a product photo (optional)</label><input id="reviewPhoto" type="file" accept="image/*"><small class="review-photo-help">Choose one photo, up to 1 MB.</small><img id="reviewPhotoPreview" class="review-photo-preview" alt="Review photo preview" hidden>
+        <label for="reviewComment">Your review</label>
+        <textarea id="reviewComment" rows="4" maxlength="500" placeholder="Share what you liked about this product..." required></textarea>
+        <button class="review-submit-button" id="reviewSubmitButton" type="submit">Submit Review</button>
+      </form>
+    </section>
+  </div>
+
+
+  <div class="account-modal-backdrop" id="accountBackdrop" aria-hidden="true">
+    <section class="account-modal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+      <button class="history-close account-close" id="closeAccount" type="button" aria-label="Close">×</button>
+      <span class="eyebrow">YOUR GMMTHÉ SPACE</span>
+      <h2 id="accountTitle">My Account</h2>
+      <p class="account-intro">Save your details for a smoother checkout and collect rewards with every purchase.</p>
+      <div class="member-card">
+        <div class="member-card-top"><strong>GMMTHÉ</strong><span>♡ MEMBER CARD</span></div>
+        <small>YOUR REWARD BALANCE</small>
+        <div class="member-points"><strong id="memberPoints">0</strong><span>POINTS</span></div>
+        <div class="member-card-bottom"><span id="memberName">GMMTHÉ FAN</span><span>100 PTS = ₱50 REWARD</span></div>
+      </div>
+      <div class="rewards-row">
+        <div><strong>Redeem your points</strong><small>100 points become ₱50 checkout credit.</small></div>
+        <button type="button" class="redeem-points-button" id="redeemPoints">Redeem 100 pts</button>
+      </div>
+      <p class="account-feedback" id="accountFeedback" aria-live="polite"></p>
+      <form id="accountForm" class="account-form">
+        <label>Full name<input id="accountName" maxlength="70" required placeholder="Your full name"></label>
+        <label>Email address<input id="accountEmail" type="email" maxlength="100" placeholder="you@example.com"></label>
+        <label>Contact number<input id="accountPhone" maxlength="20" placeholder="09XXXXXXXXX"></label>
+        <label>Delivery address<textarea id="accountAddress" maxlength="220" rows="3" placeholder="House number, street, barangay, city"></textarea></label>
+        <button type="submit" class="account-save-button">Save My Profile</button>
+      </form>
+      <p class="account-note">Demo account: details, reviews, and points are saved in this browser only. No password or real payment information is collected.</p>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

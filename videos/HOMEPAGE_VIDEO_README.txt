@@ -1,0 +1,1 @@
+Homepage video instructions\n\nPut your own homepage video in this folder and name it exactly:\nhomepage_video.mp4\n\nThis is separate from the four ship videos. The homepage photo is already connected to images/fan-collection.jpg and appears only in the hero header.\n
